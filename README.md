@@ -6,6 +6,7 @@ Some Images:
 The main window
 
 <img width="711" height="336" alt="Screenshot 2026-11-30 214853" src="https://github.com/user-attachments/assets/d3de2c64-cd6e-4280-97da-73cc90753e02" />
+
 The home screen
 
 
