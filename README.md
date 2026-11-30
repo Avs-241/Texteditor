@@ -8,6 +8,7 @@ The main window
 <img width="711" height="336" alt="Screenshot 2026-11-30 214853" src="https://github.com/user-attachments/assets/d3de2c64-cd6e-4280-97da-73cc90753e02" />
 The home screen
 
+
 <img width="688" height="412" alt="Screenshot 2026-11-30 214912" src="https://github.com/user-attachments/assets/ab86bdef-6ede-488b-9ca2-f2fdb223acf2" />
 The sign-in screen (which is actually broken currently)
 
